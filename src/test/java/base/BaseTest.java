@@ -8,7 +8,7 @@ import org.testng.annotations.BeforeMethod;
 public class BaseTest {
 
     protected WebDriver driver;
-
+//hi
     // Launch browser before every test
     @BeforeMethod
     public void setUp() {
