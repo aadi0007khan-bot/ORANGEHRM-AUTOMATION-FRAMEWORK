@@ -35,4 +35,4 @@ public class BaseTest {
         System.out.println("Browser closed successfully");
     }
 }
-//HI jenkins activated
+//HI jenkins activated now
