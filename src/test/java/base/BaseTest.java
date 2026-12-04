@@ -25,14 +25,13 @@ public class BaseTest {
     }
 
     // Close browser after every test
-    @AfterMethod
+    @AfterMethod(alwaysRun = true)
     public void tearDown() {
-
-        DriverFactory.quitDriver();
-
-        driver = null;
-
-        System.out.println("Browser closed successfully");
+        try {
+            DriverFactory.quitDriver();
+        } finally {
+            driver = null;
+            System.out.println("Browser cleanup completed");
+        }
     }
 }
-//HI jenkins
