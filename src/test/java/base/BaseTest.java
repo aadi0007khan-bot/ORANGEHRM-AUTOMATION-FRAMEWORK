@@ -1,4 +1,3 @@
-
 package base;
 
 import org.openqa.selenium.WebDriver;
@@ -14,7 +13,6 @@ public class BaseTest {
     public void setUp() {
 
         DriverFactory.initDriver();
-
         driver = DriverFactory.getDriver();
 
         driver.get(
@@ -27,6 +25,7 @@ public class BaseTest {
     // Close browser after every test
     @AfterMethod(alwaysRun = true)
     public void tearDown() {
+
         try {
             DriverFactory.quitDriver();
         } finally {
@@ -34,4 +33,6 @@ public class BaseTest {
             System.out.println("Browser cleanup completed");
         }
     }
+
+    // Jenkins activated
 }

@@ -1,1 +1,7 @@
+
 /target/
+*.log
+/test-output/
+/reports/
+.DS_Store
+Thumbs.db
