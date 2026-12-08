@@ -1,47 +1,45 @@
 
 package api.clients;
 
-import io.restassured.filter.cookie.CookieFilter;
-import io.restassured.http.ContentType;
+import java.util.Map;
+
+import api.models.EmployeeRequest;
+import api.specs.ApiSpecifications;
+
+import io.restassured.response.Response;
 
 import static io.restassured.RestAssured.given;
 
-// Import EmployeeRequest from your actual model package
-
 public class PimApiClient {
 
-    // Create Employee through API
-    public static String createEmployeeViaApi(
+    public static Response createEmployeeViaApi(
             EmployeeRequest empPayload,
-            CookieFilter sessionFilter) {
+            Map<String, String> sessionCookies) {
 
         return given()
-
-            .baseUri(
-                "https://opensource-demo.orangehrmlive.com"
-            )
-
-            .basePath(
-                "/web/index.php/api/v2/pim/employees"
-            )
-
-            .filter(sessionFilter)
-
-            .contentType(ContentType.JSON)
-
-            .body(empPayload)
-
+                .spec(ApiSpecifications.getRequestSpec())
+                .cookies(sessionCookies)
+                .body(empPayload)
         .when()
-
-            .post()
-
+                .post()
         .then()
-
-            .statusCode(200)
-
-            .extract()
-
-            .jsonPath()
-            .getString("data.empNumber");
+                .extract()
+                .response();
     }
+
+public static Response getEmployee(
+        int empNumber,
+        String accessToken) {
+
+    return given()
+            .spec(ApiSpecifications.getRequestSpec())
+            .auth()
+            .oauth2(accessToken)
+    .when()
+            .get("/" + empNumber)
+    .then()
+            .extract()
+            .response();
+}
+
 }
