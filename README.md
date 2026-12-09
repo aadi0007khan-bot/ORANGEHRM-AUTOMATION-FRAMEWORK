@@ -87,6 +87,23 @@ The project is configured to execute the Maven test suite through Jenkins.
 The Admin user creation test encountered a Selenium TimeoutException while waiting for the expected employee autocomplete option `Siva Test`.
 
 This demonstrates practical experience in analyzing automation failures, investigating dynamic UI elements, and identifying test data dependencies.
+## Jenkins CI Execution
+
+- Build: #20
+- Total Test Cases: 6
+- Passed: 5
+- Failed: 1
+- Skipped: 0
+- Build Status: UNSTABLE
+
+### Known Issue
+
+Admin user creation test may fail when the
+selected employee is unavailable in the shared
+OrangeHRM demo environment.
+
+This is caused by shared test data that can be
+modified or deleted by other users.
 
 ## How to Run the Project
 
