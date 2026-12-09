@@ -6,28 +6,28 @@
 
 I am a QA Automation Engineer with 3+ years of experience in Software Testing, specializing in Java, Selenium WebDriver, TestNG, and API Testing.
 
-My experience and technical focus include designing automation test scripts, developing reusable framework components, validating end-to-end application workflows, identifying defects, debugging failures, and executing automated test suites.
+My experience includes designing automation test scripts, developing reusable framework components, validating end-to-end application workflows, identifying defects, debugging failures, and executing automated test suites.
 
 This project demonstrates my practical automation skills through a Java-based Selenium framework built for the OrangeHRM application.
 
 ## Project Overview
 
-The OrangeHRM Automation Framework is designed to automate key HR application workflows using Selenium WebDriver, Java, and TestNG.
+The OrangeHRM Automation Framework automates key HR application workflows using Selenium WebDriver, Java, and TestNG.
 
 The framework follows the **Page Object Model (POM)** design pattern to improve maintainability, reusability, and separation of test logic from page-level interactions.
 
 ## Key Features
 
-- Java-based Selenium WebDriver automation.
-- Page Object Model (POM) implementation.
-- TestNG test execution and assertions.
-- Maven dependency and build management.
-- Reusable WebDriver and utility classes.
-- Explicit waits for dynamic web elements.
-- ExtentReports test reporting.
-- REST Assured API testing setup.
-- Jenkins-based CI test execution.
-- Git and GitHub version control.
+- Java-based Selenium WebDriver automation
+- Page Object Model (POM) implementation
+- TestNG test execution and assertions
+- Maven dependency and build management
+- Reusable WebDriver and utility classes
+- Explicit waits for dynamic web elements
+- ExtentReports test reporting
+- REST Assured API testing setup
+- Jenkins-based CI test execution
+- Git and GitHub version control
 
 ## Application Modules Covered
 
@@ -42,7 +42,7 @@ The framework follows the **Page Object Model (POM)** design pattern to improve 
 
 ## Framework Architecture
 
-The project uses a maintainable automation structure based on Page Object Model.
+The framework uses a modular automation structure based on the Page Object Model.
 
 **Framework components:**
 
@@ -53,6 +53,12 @@ The project uses a maintainable automation structure based on Page Object Model.
 - **TestNG:** Test execution and assertions.
 - **Maven:** Dependency management and build execution.
 - **ExtentReports:** Test execution reporting.
+
+## Framework Execution Flow
+
+The following diagram illustrates the framework architecture, UI and API automation flows, CI execution, and reporting structure.
+
+![OrangeHRM Framework Architecture](docs/OrangeHRM_Framework_Flowchart.png)
 
 ## Technology Stack
 
@@ -77,33 +83,18 @@ The project is configured to execute the Maven test suite through Jenkins.
 
 | Metric | Result |
 |---|---:|
+| Build | #20 |
 | Total Tests | 6 |
 | Passed | 5 |
 | Failed | 1 |
+| Skipped | 0 |
 | Jenkins Result | UNSTABLE |
 
-**Failure Analysis**
+### Failure Analysis
 
-The Admin user creation test encountered a Selenium TimeoutException while waiting for the expected employee autocomplete option `Siva Test`.
+The `AdminTest.verifyCreateAndSearchAdminUser` test encountered a Selenium `TimeoutException` while waiting for the expected employee autocomplete option `Siva Test`.
 
-This demonstrates practical experience in analyzing automation failures, investigating dynamic UI elements, and identifying test data dependencies.
-## Jenkins CI Execution
-
-- Build: #20
-- Total Test Cases: 6
-- Passed: 5
-- Failed: 1
-- Skipped: 0
-- Build Status: UNSTABLE
-
-### Known Issue
-
-Admin user creation test may fail when the
-selected employee is unavailable in the shared
-OrangeHRM demo environment.
-
-This is caused by shared test data that can be
-modified or deleted by other users.
+The failure may be related to test data availability in the shared OrangeHRM demo environment. This highlights the importance of investigating dynamic UI elements and managing test data dependencies.
 
 ## How to Run the Project
 
@@ -125,7 +116,7 @@ cd ORANGEHRM-AUTOMATION.FRAMEWORK
 mvn clean test
 ```
 
-**Prerequisites**
+### Prerequisites
 
 - Java 21
 - Maven
