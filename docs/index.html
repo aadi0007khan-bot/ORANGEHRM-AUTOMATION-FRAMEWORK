@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OrangeHRM QA Automation Framework using Java, Selenium, TestNG and Maven">
+  <title>OrangeHRM | QA Automation Framework</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+      color: #f1f5f9;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111d30;
+      padding: 20px 8%;
+      border-bottom: 1px solid #26364e;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav h2 {
+      color: #69a7ff;
+    }
+
+    nav a {
+      color: #dbeafe;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    .hero {
+      padding: 90px 8%;
+      background: linear-gradient(135deg, #142642, #0b1220);
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      color: #69a7ff;
+    }
+
+    .hero p {
+      max-width: 750px;
+      color: #cbd5e1;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 22px;
+      background: #69a7ff;
+      color: #071326;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 55px 8%;
+    }
+
+    section h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #69a7ff;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #17263d;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #26364e;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #61dfbd;
+    }
+
+    .card p {
+      color: #cbd5e1;
+    }
+
+    .tech span {
+      display: inline-block;
+      background: #17263d;
+      border: 1px solid #344967;
+      padding: 10px 16px;
+      border-radius: 20px;
+      margin: 6px;
+    }
+
+    .structure {
+      background: #080f1b;
+      padding: 25px;
+      border-radius: 10px;
+      overflow-x: auto;
+      border: 1px solid #26364e;
+    }
+
+    pre {
+      color: #dbeafe;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .flow-image {
+      width: 100%;
+      max-width: 850px;
+      margin-top: 25px;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111d30;
+      color: #94a3b8;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      nav a {
+        margin-left: 8px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <h2>ORANGEHRM QA</h2>
+
+      <div>
+        <a href="#overview">Overview</a>
+        <a href="#technology">Technology</a>
+        <a href="#structure">Structure</a>
+        <a href="#execution">Execution</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>OrangeHRM Automation Framework</h1>
+
+    <p>
+      A Java-based UI Automation Framework built using
+      Selenium WebDriver, TestNG and Maven.
+      This project demonstrates automation testing,
+      Page Object Model design and CI execution using Jenkins.
+    </p>
+
+    <a class="btn"
+       href="https://github.com/aadi0007khan-bot/ORANGEHRM-AUTOMATION.FRAMEWORK"
+       target="_blank">
+       View GitHub Repository
+    </a>
+  </div>
+
+  <section id="overview">
+    <h2>Project Overview</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Page Object Model</h3>
+        <p>
+          Reusable page classes separate web elements
+          and page actions from test cases.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>TestNG Framework</h3>
+        <p>
+          TestNG manages test execution,
+          test methods and suite configuration.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>CI Integration</h3>
+        <p>
+          Jenkins executes the Maven test suite
+          as part of the automation workflow.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="technology">
+    <h2>Technology Stack</h2>
+
+    <div class="tech">
+      <span>Java 21</span>
+      <span>Selenium WebDriver</span>
+      <span>TestNG</span>
+      <span>Maven</span>
+      <span>Jenkins</span>
+      <span>Git</span>
+      <span>GitHub</span>
+      <span>ExtentReports</span>
+    </div>
+  </section>
+
+  <section id="structure">
+    <h2>Project Structure</h2>
+
+    <div class="structure">
+<pre>
+ORANGEHRM-AUTOMATION.FRAMEWORK/
+│
+├── src/
+│   ├── main/
+│   │   └── java/
+│   │       ├── pages/
+│   │       └── utilities/
+│   │
+│   └── test/
+│       └── java/
+│           └── tests/
+│
+├── docs/
+│   ├── index.html
+│   └── orange-framework-flow-chart.png
+│
+├── pom.xml
+├── testng.xml
+└── README.md
+</pre>
+    </div>
+
+    <p style="margin-top:15px;color:#94a3b8;">
+      Explore the GitHub repository for the complete and current source structure.
+    </p>
+
+    <img
+      src="orange-framework-flow-chart.png"
+      alt="OrangeHRM Framework Execution Flow"
+      class="flow-image">
+  </section>
+
+  <section id="execution">
+    <h2>Framework Execution Flow</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Step 1 - Build</h3>
+        <p>Maven manages dependencies and compiles the project.</p>
+      </div>
+
+      <div class="card">
+        <h3>Step 2 - Browser</h3>
+        <p>Selenium launches the browser and opens OrangeHRM.</p>
+      </div>
+
+      <div class="card">
+        <h3>Step 3 - Test</h3>
+        <p>TestNG executes the automation test scenarios.</p>
+      </div>
+
+      <div class="card">
+        <h3>Step 4 - Report</h3>
+        <p>Test execution results are collected for review.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:25px;">
+      <h3>Run Automation Tests</h3>
+      <p>Execute the following Maven command:</p>
+      <p style="margin-top:10px;color:#61dfbd;">
+        mvn clean test
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Source Code</h2>
+
+    <p>
+      Explore the complete OrangeHRM Automation Framework
+      source code and project documentation on GitHub.
+    </p>
+
+    <a class="btn"
+       href="https://github.com/aadi0007khan-bot/ORANGEHRM-AUTOMATION.FRAMEWORK"
+       target="_blank">
+       Open GitHub Project
+    </a>
+  </section>
+
+  <footer>
+    <p>OrangeHRM QA Automation Framework | Portfolio Project</p>
+    <p>Java | Selenium | TestNG | Maven | Jenkins</p>
+  </footer>
+
+</body>
+</html>
